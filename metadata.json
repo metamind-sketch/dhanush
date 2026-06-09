@@ -1,0 +1,6 @@
+{
+  "name": "Website Builder",
+  "description": "An interactive website previewer and customization studio. Choose from curated templates, customize theme colors and typography, edit text inline, view responsiveness across multiple layouts, and export the finished codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

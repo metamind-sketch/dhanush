@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,wght@0,300..900;1,300..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&family=Outfit:wght@300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: var(--clr-primary-50);
+  --color-primary-100: var(--clr-primary-100);
+  --color-primary-200: var(--clr-primary-200);
+  --color-primary-500: var(--clr-primary-500);
+  --color-primary-600: var(--clr-primary-600);
+  --color-primary-700: var(--clr-primary-700);
+  --color-primary-900: var(--clr-primary-900);
+  
+  --color-accent-50: var(--clr-accent-50);
+  --color-accent-100: var(--clr-accent-100);
+  --color-accent-500: var(--clr-accent-500);
+  --color-accent-600: var(--clr-accent-600);
+  --color-accent-700: var(--clr-accent-700);
+
+  --font-serif: "Cormorant Garamond", "Lora", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", var(--font-family-mono), monospace;
+  --font-display: "Space Grotesk", "Outfit", system-ui, sans-serif;
+}
+
+/* Base definitions for the color theme mappings */
+:root {
+  /* Default emerald */
+  --clr-primary-50: #ecfdf5;
+  --clr-primary-100: #d1fae5;
+  --clr-primary-200: #a7f3d0;
+  --clr-primary-500: #10b981;
+  --clr-primary-600: #059669;
+  --clr-primary-700: #047857;
+  --clr-primary-900: #064e3b;
+  
+  --clr-accent-50: #ecfeff;
+  --clr-accent-100: #cffafe;
+  --clr-accent-500: #06b6d4;
+  --clr-accent-600: #0891b2;
+  --clr-accent-700: #0369a1;
+}
+
+/* Theme overrides */
+.theme-natural {
+  --clr-primary-50: #fdfcf8;    /* Background warm cream */
+  --clr-primary-100: #f5f5f0;   /* Light warm gray-green block */
+  --clr-primary-200: #e5e5dc;   /* Border tone / light accent split */
+  --clr-primary-500: #5a5a40;   /* Forest active sage green brand */
+  --clr-primary-600: #4a4a33;   /* Deep sage hover */
+  --clr-primary-700: #3d3d30;   /* Dark sage text/header */
+  --clr-primary-900: #29291d;   /* Very dark Charcoal/Sage */
+  
+  --clr-accent-50: #fcfcf9;
+  --clr-accent-100: #f1f1e8;
+  --clr-accent-500: #a8a890;   /* Mellow sage/gold */
+  --clr-accent-600: #8f8f75;
+  --clr-accent-700: #707060;   /* Subtext Neutral Grey */
+}
+
+/* Natural Theme Element Overrides for Seamless Aesthetic Integrity */
+.theme-natural, .theme-natural * {
+  /* Soft, earth-toned custom selection highlight */
+  ::selection {
+    background-color: #5a5a40;
+    color: #fdfcf8;
+  }
+}
+
+.theme-natural {
+  color: #3d3d30;
+}
+
+.theme-natural .text-neutral-900,
+.theme-natural .text-slate-900 {
+  color: #3d3d30;
+}
+
+.theme-natural .text-slate-600,
+.theme-natural .text-neutral-600,
+.theme-natural .text-neutral-500 {
+  color: #707060;
+}
+
+/* Warm earth borders and containers */
+.theme-natural .border-neutral-100,
+.theme-natural .border-neutral-200,
+.theme-natural .border-slate-100,
+.theme-natural .border-slate-200 {
+  border-color: #e5e5dc;
+}
+
+.theme-natural .bg-white {
+  background-color: #fdfcf8;
+}
+
+.theme-natural .bg-neutral-50 {
+  background-color: #f5f5f0;
+}
+
+.theme-emerald {
+  --clr-primary-50: #ecfdf5;
+  --clr-primary-100: #d1fae5;
+  --clr-primary-200: #a7f3d0;
+  --clr-primary-500: #10b981;
+  --clr-primary-600: #059669;
+  --clr-primary-700: #047857;
+  --clr-primary-900: #064e3b;
+  
+  --clr-accent-50: #ecfeff;
+  --clr-accent-100: #cffafe;
+  --clr-accent-500: #06b6d4;
+  --clr-accent-600: #0891b2;
+  --clr-accent-700: #0e7490;
+}
+
+.theme-slate {
+  --clr-primary-50: #e0f2fe;
+  --clr-primary-100: #f1f5f9;
+  --clr-primary-200: #cbd5e1;
+  --clr-primary-500: #4f46e5;
+  --clr-primary-600: #4338ca;
+  --clr-primary-700: #3730a3;
+  --clr-primary-900: #1e1b4b;
+  
+  --clr-accent-50: #f0f9ff;
+  --clr-accent-100: #e0f2fe;
+  --clr-accent-500: #0284c7;
+  --clr-accent-600: #0369a1;
+  --clr-accent-700: #1d4ed8;
+}
+
+.theme-ochre {
+  --clr-primary-50: #fffbeb;
+  --clr-primary-100: #fef3c7;
+  --clr-primary-200: #fde68a;
+  --clr-primary-500: #ca8a04;
+  --clr-primary-600: #b45309;
+  --clr-primary-700: #92400e;
+  --clr-primary-900: #78350f;
+  
+  --clr-accent-50: #fff1f2;
+  --clr-accent-100: #ffe4e6;
+  --clr-accent-500: #e11d48;
+  --clr-accent-600: #be123c;
+  --clr-accent-700: #9f1239;
+}
+
+.theme-violet {
+  --clr-primary-50: #faf5ff;
+  --clr-primary-100: #f3e8ff;
+  --clr-primary-200: #e9d5ff;
+  --clr-primary-500: #8b5cf6;
+  --clr-primary-600: #7c3aed;
+  --clr-primary-700: #6d28d9;
+  --clr-primary-900: #4c1d95;
+  
+  --clr-accent-50: #fdf2f8;
+  --clr-accent-100: #fce7f3;
+  --clr-accent-500: #ec4899;
+  --clr-accent-600: #db2777;
+  --clr-accent-700: #be185d;
+}
+
+/* Custom scrollbars and transitions */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.5);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.7);
+}
+
+/* Visual frame viewports support */
+iframe, .viewport-preview-container {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
